@@ -87,6 +87,7 @@ Usually starts at mid-level roles and carries more weight with seniority. Learn 
 - [interviewing.io system design guide](https://interviewing.io/guides/system-design-interview) - Long free guide to system design interviews from senior interviewers.
 - [Google SRE Book](https://sre.google/sre-book/table-of-contents) - Free book on building and operating reliable production systems.
 - [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected) - Official framework for secure, reliable, and efficient cloud systems.
+- [Mentaro System Design Interview Questions](https://github.com/mrZedov/mentaro-interview-questions/tree/main/system-design) - 17 free practice questions covering architectural decisions, scalability, and system design trade-offs.
 
 ## Low-Level Design
 
