@@ -42,6 +42,7 @@ Coding rounds make up most of a loop at every large company. Solving a focused s
 - [LeetCode Patterns](https://seanprashad.com/leetcode-patterns) - Free coding questions grouped by the pattern that solves them.
 - [Striver's A2Z DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet) - Free ordered problem list from basics to advanced topics, with video solutions.
 - [Codeforces](https://codeforces.com) - Timed contests that build speed under pressure.
+- [AlgoSimplified](https://algosimplified.dev) - Free practice sheets for Blind 75, LeetCode 150, and DSA patterns, with guides on when each pattern applies.
 
 ## Coding Patterns and Courses
 
